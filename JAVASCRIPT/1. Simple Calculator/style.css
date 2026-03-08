@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(215, 146, 243);
+}
+.container{
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.sub{
+    height: 250px;
+    width: 450px;
+    background-color: rgb(132, 0, 255);
+    padding:1rem ;
+    border-radius:.5rem;
+}
+button{
+    padding: 5px;
+}
+input{
+    padding: 6px;
+}
+#res{
+     color: rgb(24, 3, 3);
+}
