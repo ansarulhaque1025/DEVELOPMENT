@@ -1,0 +1,18 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: auto;
+    background-color: #F7E3AF;
+}
+textarea{
+    width: 300px;
+    height: 120px;
+    font-size: 16px;
+    padding: 10px;
+    background-color: #F3EEC3;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+p{
+    font-size: 18px;
+    margin-top: 10px;
+}
